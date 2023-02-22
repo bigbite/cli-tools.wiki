@@ -11,11 +11,10 @@ To run this script, use this command:
 ### Options
 
 
-#### `-r` 
-Required. This is the repository name, e.g. bbdocker.
+**`-r`** Required. This is the repository name, e.g. bbdocker.
 
-#### `-p`
-Optional. If the package name is different to the name of the repo, specify it here.
+**`-p`** Optional. If the package name is different to the name of the repo, specify it here.
 
-### `-v`
-Optional. Specify a custom version. If not specified, it will fetch the latest version.
+**`-v`** Optional. Specify a custom version. If not specified, it will fetch the latest version.
+***
+
