@@ -1,5 +1,3 @@
-# install.sh
-
 This script installs a binary from GitHub releases in the format of `[package-name]-[package-version]-[os]-[architexture]`. For example, bbdocker 1.0.0 for MacOS Silicon would be `bbdocker-1.0.0-macos-arm64`.
 
 ## Usage
