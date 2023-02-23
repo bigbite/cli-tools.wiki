@@ -5,7 +5,10 @@ This script installs a binary from GitHub releases in the format of `[package-na
 To run this script, use this command:
 
 ```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/bigbite/cli-tools/main/install.sh)" -s -r [repo-name] -p [package-name] -v [version]
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/bigbite/cli-tools/main/install.sh)" -s \
+  -r [repo-name] \
+  -p [package-name] \
+  -v [version]
 ```
 
 ### Options
