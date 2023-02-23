@@ -1,1 +1,1 @@
-Welcome to the cli-tools wiki!
+Check the sidebar for usage on the cli-tools scripts.
